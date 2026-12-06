@@ -68,7 +68,7 @@ $ sudo apt install python3-dev
 $ sudo apt install python3-build
 $ sudo apt install i2c-tools
 ```
-The BME690 uses I2C which will need to be enabled on the target PI and can be enabled using raspi-config and the "Interface Options" menu. i2c-tools (apt install i2c-tools) is a useful utility to validate the I2C port your sensor is working on (i2cdetect -y 1).  The connection of the Shuttle Board to a PI is described in the folder sensor-wiring. 
+The BMV080 uses I2C which will need to be enabled on the target PI and can be enabled using raspi-config and the "Interface Options" menu. i2c-tools (apt install i2c-tools) is a useful utility to validate the I2C port your sensor is working on (i2cdetect -y 1).  The connection of the Shuttle Board to a PI is described in the folder sensor-wiring. 
 
 
 ## Build (on the target machine)
