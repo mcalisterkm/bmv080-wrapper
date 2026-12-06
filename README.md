@@ -51,7 +51,7 @@ Concretely:
 
 ## Prerequisites
 
-- Raspberry Pi (armv6 or armv8_a) running Raspberry Pi OS, **or** a Linux
+- Raspberry Pi running Raspberry Pi OS, **or** a Linux
   host with the Bosch Raspberry Pi-compatible SDK available
 - Python 3.8+
 - The Bosch BMV080 SDK - BMV080-SDK-v11.3.1
