@@ -118,7 +118,7 @@ python3 -m pip install dist/*.whl
 If you change the selected library, remove the previous build/ and dist/ directories before rebuilding so that an old wheel is not installed accidentally. A mismatched library can fail during linking with an error such as "file in wrong format". 
 
 
-### Walkthrough of a build and install with Raspbian tryxie 64bit on a PI4.
+### Walkthrough of a build and install with Raspbian trixie 64bit on a PI4.
 ```
 $ i2cdetect -y  1
      0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
@@ -204,7 +204,7 @@ Successfully installed bmv080-wrapper-0.1.0
 
 ```
 
-### Walkthrough of a build and install with Raspbian tryxie 32bit on a PI Zero.
+### Walkthrough of a build and install with Raspbian trixie 32bit on a PI Zero.
 
 Starting whith the bmv080-wrapper and SDK unpacked, the next step is to create the virtual environment.
 
