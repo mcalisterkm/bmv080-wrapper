@@ -60,7 +60,7 @@ Concretely:
     - BOSCH Sensortec BMV080 Shuttle Board
     - DFRobot/Fermion BMV080
 
-Testing has only been carried out with the Bosch Shuttle Board.
+Testing has only been carried out with the Bosch Shuttle Board (see sensor-wiring).
 
 Recent releases of Raspbian have common Python modules distributed via a package manager, and the following packages are required: 
 ``` 
