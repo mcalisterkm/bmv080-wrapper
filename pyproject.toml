@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bmv080-wrapper"
+version = "0.1.0"
+description = "Python wrapper for the Bosch BMV080 particulate matter sensor SDK (Linux / Raspberry Pi, I2C)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "bmv080-wrapper authors" }]
+keywords = ["bosch", "bmv080", "pm2.5", "i2c", "raspberry-pi", "particulate"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+]
+# NOTE: the Bosch BMV080 SDK is intentionally NOT a dependency here.
+# Each user builds locally against their own SDK copy (see README).
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
