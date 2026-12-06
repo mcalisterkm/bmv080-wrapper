@@ -32,7 +32,7 @@ The BMV080 is a small particulate sensor, using a laser and software algorithms 
                                                 ┌────────────────────────┐
                                                 │ lib_bmv080.so          │  (Bosch, local)
                                                 │ lib_postProcessor.so   │  (Bosch, local)
-                                                └──────────┬──────────────┘
+                                                └──────────┬─────────────┘
                                                            │ I2C  (/dev/i2c-N)
                                                            ▼
                                                          BMV080 sensor
