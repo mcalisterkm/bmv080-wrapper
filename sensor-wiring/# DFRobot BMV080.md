@@ -1,6 +1,6 @@
 # DFRobot BMV080
 
-The DFRobot module comes with seperate headers, and is the smallest module/board I have seen available. For ease of handling I wired a SparKFun Qwic Adapter using I2C wiring. 
+The DFRobot module comes with seperate headers, and is the smallest module/board I have seen available. For ease of handling I wired it to a Sparkfun Qwic Adapter using I2C wiring. 
 
 ![DFRobot-module](./img/6975.png "style=width:600px")
 
@@ -35,5 +35,5 @@ I wired the DFRobot module to a Sparkfun Qwic connector wiring 3.3v GND SDA and 
 		SCL   5 6  GND     
 
 
-
+![DFRobot-module](./img/6983.png "style=width:600px")
 
