@@ -22,7 +22,7 @@ According to the DFRobot schematic the power domains VDDL, VDDA, VDDD, VDDIO are
 
 ![DFRobot-module](./img/6976.png "style=width:600px")
 
-The DFRobot module is compact with less protection for the sensor than other modules, however it does have a lense over the laser/diode and it's size and lack of protrusions makes it easy/flexible when considering mounting.
+The DFRobot module is compact with less protection covering for the sensor than other modules, however it does have a lens over the laser/diode and it's size and lack of protrusions makes it easy/flexible when considering mounting.
 
 ## Wiring
 
